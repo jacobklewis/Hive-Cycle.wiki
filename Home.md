@@ -1,5 +1,3 @@
-![HiveCycle Logo](logo.png)
-
 # HiveCycle
 
 A modular, type-safe TypeScript framework for running background task queues. `HiveCycle` provides a robust backbone for processing queued jobs with concurrency control, automatic retries/requeues, and pluggable queue storage.
